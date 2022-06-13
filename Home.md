@@ -100,7 +100,7 @@ The `<dimension/>` tag has attributes `parameter`, `name`, `min` and `max`.
 
 # Local installation
 
-To install `ncmask` locally, you first have to log onto the ppi,
+To install `ncmask` locally, you first have to log onto the `PPI`,
 
       ssh ppi-clogin-b1
 
@@ -110,6 +110,8 @@ The you have to download the source code from github and compile
       cd ncmask
       make
       ls ncmask/*.bin
+
+# Updating the `nctools` module on `PPI`
 
 The `ncmask.bin` software is part of the `nctools` module. You may install a new module by creating a new module file and directory in,
 
